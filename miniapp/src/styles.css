@@ -1,0 +1,59 @@
+:root{
+  --bg:#0b0f17;
+  --panel:#0f1726;
+  --text:#eaf0ff;
+  --muted:rgba(234,240,255,.72);
+  --muted2:rgba(234,240,255,.52);
+  --stroke:rgba(255,255,255,.10);
+  --shadow: 0 18px 40px rgba(0,0,0,.55);
+  --radius2:24px;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  color:var(--text);
+  background:var(--bg);
+}
+.container{max-width:960px;margin:0 auto;padding:14px 14px 92px;}
+.card{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02)); border:1px solid var(--stroke); border-radius:var(--radius2); box-shadow: var(--shadow);}
+.hero{position:relative; overflow:hidden;}
+.hero img{width:100%; height:240px; object-fit:cover; display:block; filter:saturate(1.1) contrast(1.02);}
+.heroOverlay{position:absolute; inset:0; background:linear-gradient(180deg, rgba(11,15,23,.05) 10%, rgba(11,15,23,.70) 70%, rgba(11,15,23,.92) 100%);}
+.heroInner{position:absolute; left:0; right:0; bottom:0; padding:18px 16px;}
+.brandTop{display:flex; align-items:center; justify-content:center; padding:12px 0 10px; font-weight:800; letter-spacing:.06em; opacity:.95;}
+.brandTop span{font-size:22px}
+.hTitle{font-size:26px; font-weight:900; margin:0 0 6px;}
+.hSub{margin:0; color:var(--muted); font-size:14px}
+.hPartner{margin:10px 0 0; color:var(--muted2); font-size:13px}
+.tabsWrap{position:sticky; top:0; z-index:10; margin-top:12px}
+.tabs{display:flex; gap:10px; padding:10px; border-radius:999px; backdrop-filter: blur(10px); background:rgba(15,23,38,.60); border:1px solid var(--stroke);}
+.tabBtn{flex:1; padding:10px; border-radius:999px; border:1px solid transparent; background:transparent; color:var(--muted); font-weight:800; font-size:13px; cursor:pointer;}
+.tabBtn.active{background:rgba(255,255,255,.06); color:var(--text); border-color:rgba(255,255,255,.10);}
+.sectionTitle{margin:18px 2px 12px; font-size:20px; font-weight:900;}
+.grid3{display:grid; grid-template-columns: repeat(3, 1fr); gap:12px;}
+@media(max-width:820px){.grid3{grid-template-columns:1fr;}}
+.roomCard{overflow:hidden; border-radius:var(--radius2); border:1px solid var(--stroke); background:rgba(255,255,255,.03);}
+.roomImg{width:100%; height:160px; object-fit:cover; display:block;}
+.roomBody{padding:12px;}
+.roomName{font-weight:900; font-size:16px; margin:0 0 8px;}
+.bullets{margin:0; padding-left:18px; color:var(--muted); font-size:13px; line-height:1.4;}
+.btn{display:inline-flex; align-items:center; justify-content:center; width:100%; margin-top:10px; padding:11px 12px; border-radius:14px; border:1px solid rgba(255,255,255,.10); cursor:pointer; font-weight:900;}
+.btnPrimary{background:linear-gradient(180deg, rgba(36,181,198,.95), rgba(36,181,198,.78)); color:#061016;}
+.btnGhost{background:rgba(255,255,255,.04); color:var(--text);}
+.panel{padding:14px; border-radius:var(--radius2); border:1px solid var(--stroke); background:rgba(255,255,255,.03);}
+.text{color:var(--muted); font-size:14px; line-height:1.55; margin:0;}
+.form{display:flex; flex-direction:column; gap:10px;}
+.field{display:flex; align-items:center; gap:10px; padding:12px; border-radius:16px; border:1px solid var(--stroke); background:rgba(0,0,0,.15);}
+.field label{min-width:92px; color:var(--muted2); font-size:13px;}
+.field input, .field select{width:100%; background:transparent; border:none; outline:none; color:var(--text); font-size:14px;}
+.stepper{display:flex; align-items:center; gap:10px; justify-content:flex-end;}
+.stepper button{width:36px; height:32px; border-radius:10px; border:1px solid var(--stroke); background:rgba(255,255,255,.04); color:var(--text); cursor:pointer; font-size:18px; line-height:0;}
+.stepper span{min-width:22px; text-align:center; font-weight:900;}
+.bottomBar{position:fixed; left:0; right:0; bottom:0; background:rgba(11,15,23,.72); border-top:1px solid var(--stroke); backdrop-filter: blur(12px);}
+.bottomInner{max-width:960px; margin:0 auto; padding:10px 14px; display:flex; gap:10px;}
+.bottomInner button{flex:1}
+.badge{display:inline-flex; gap:8px; align-items:center; padding:6px 10px; border:1px solid var(--stroke); border-radius:999px; background:rgba(255,255,255,.03); color:var(--muted); font-size:12px;}
+.small{color:var(--muted2); font-size:12px;}
+hr.sep{border:none; border-top:1px solid rgba(255,255,255,.08); margin:12px 0;}

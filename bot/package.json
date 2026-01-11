@@ -1,0 +1,14 @@
+{
+  "name": "oka-tours-mini-crm-bot",
+  "private": true,
+  "version": "1.0.0-test3",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "dotenv": "^16.4.5",
+    "better-sqlite3": "^11.7.0"
+  }
+}
